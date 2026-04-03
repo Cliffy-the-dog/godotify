@@ -1,11 +1,13 @@
 [gd_scene format=4 uid="uid://c83dnen6wed7t"]
 
 [ext_resource type="Script" uid="uid://blx2u6ae1i2h7" path="res://file_dialog.gd" id="1_88dsx"]
-[ext_resource type="Texture2D" uid="uid://cswxoxqn0mq3a" path="res://OIP-C-removebg-preview.png" id="1_mqk14"]
+[ext_resource type="FontFile" uid="uid://chlekgcpmn4hu" path="res://ka1.ttf" id="2_k8g1s"]
 [ext_resource type="Texture2D" uid="uid://b4jvhc81p5ayq" path="res://wp6903417.jpg" id="3_5m1mq"]
-[ext_resource type="Texture2D" uid="uid://clejw0q7rh0oc" path="res://Playbutton-removebg-preview-removebg-preview.png" id="4_ayn56"]
-[ext_resource type="Texture2D" uid="uid://cymwjosyowioh" path="res://image-removebg-preview.png" id="5_qxb4c"]
+[ext_resource type="Texture2D" uid="uid://ynw32fpngssb" path="res://SaveButtonPixel-removebg-preview.png" id="3_i0knv"]
+[ext_resource type="Texture2D" uid="uid://bkrxlbnqoqij0" path="res://PlayButtonPixel-removebg-preview.png" id="4_k8g1s"]
+[ext_resource type="Texture2D" uid="uid://b26dol77ufy3r" path="res://PlayButtonDark-removebg-preview.png" id="5_i0knv"]
 [ext_resource type="Script" uid="uid://chy6wr4qbl7hw" path="res://audioPlayScript.gd" id="6_hoct8"]
+[ext_resource type="Texture2D" uid="uid://bxq8p28o0wgm5" path="res://icon.svg" id="8_15gqu"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qxb4c"]
 bg_color = Color(0, 0.8392157, 1, 1)
@@ -140,8 +142,9 @@ size_flags_stretch_ratio = 0.0
 theme_override_colors/font_color = Color(0.33689666, 1, 0.84892327, 1)
 theme_override_colors/font_pressed_color = Color(1.6364455e-06, 0.7628915, 0.63010645, 1)
 theme_override_colors/font_hover_color = Color(0, 0.7647059, 0.6313726, 1)
+theme_override_fonts/font = ExtResource("2_k8g1s")
 theme_override_font_sizes/font_size = 46
-theme_override_icons/icon = ExtResource("1_mqk14")
+theme_override_icons/icon = ExtResource("3_i0knv")
 theme_override_styles/normal = SubResource("StyleBoxFlat_qxb4c")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_k8g1s")
 theme_override_styles/hover = SubResource("StyleBoxFlat_i0knv")
@@ -154,14 +157,15 @@ expand_icon = true
 
 [node name="Playbutton" type="TextureButton" parent="Manager/Camera2D/Audio Player" unique_id=2111073823]
 unique_name_in_owner = true
-offset_left = 709.0
+offset_left = 689.0
 offset_top = 177.0
-offset_right = 983.0
-offset_bottom = 451.0
+offset_right = 883.0
+offset_bottom = 337.0
+scale = Vector2(1.64, 1.64)
 action_mode = 0
-texture_normal = ExtResource("4_ayn56")
-texture_pressed = ExtResource("5_qxb4c")
-texture_hover = ExtResource("5_qxb4c")
+texture_normal = ExtResource("4_k8g1s")
+texture_pressed = ExtResource("5_i0knv")
+texture_hover = ExtResource("5_i0knv")
 
 [node name="ProgressBar" type="ProgressBar" parent="Manager/Camera2D/Audio Player" unique_id=604531700]
 unique_name_in_owner = true
@@ -182,28 +186,45 @@ script = ExtResource("6_hoct8")
 [node name="Asthetics" type="Node" parent="Manager/Camera2D" unique_id=1560657522]
 
 [node name="Upload" type="Label" parent="Manager/Camera2D/Asthetics" unique_id=1128809089]
-offset_left = 53.0
-offset_right = 496.0
-offset_bottom = 175.0
+offset_left = 12.0
+offset_top = 55.0
+offset_right = 675.0
+offset_bottom = 230.0
 theme_override_colors/font_color = Color(0, 1, 1, 1)
-theme_override_font_sizes/font_size = 128
+theme_override_fonts/font = ExtResource("2_k8g1s")
+theme_override_font_sizes/font_size = 104
 text = "Upload"
 
 [node name="Play" type="Label" parent="Manager/Camera2D/Asthetics" unique_id=1093247098]
-offset_left = 709.0
-offset_top = -2.0
-offset_right = 994.0
-offset_bottom = 351.0
+offset_left = 684.0
+offset_top = 49.0
+offset_right = 1109.0
+offset_bottom = 340.0
 theme_override_colors/font_color = Color(0, 1, 1, 1)
-theme_override_font_sizes/font_size = 128
+theme_override_fonts/font = ExtResource("2_k8g1s")
+theme_override_font_sizes/font_size = 104
 text = "Play
 "
 
 [node name="TileMapLayer" type="TileMapLayer" parent="Manager/Camera2D/Asthetics" unique_id=148243011]
 z_index = -9
 position = Vector2(576, 324)
-tile_map_data = PackedByteArray("AAD9//7/AAAEAAAAAAD+//7/AAAEAAAAAAD///7/AAAEAAAAAAAAAP7/AAAEAAAAAAABAP7/AAAEAAAAAAACAP7/AAAEAAAAAAACAP//AAADAAAAAAACAAAAAAADAAAAAAACAAEAAAAEAAAAAAABAAEAAAAEAAAAAAAAAAEAAAAEAAAAAAD//wEAAAAEAAAAAAD+/wEAAAAEAAAAAAD9/wEAAAAEAAAAAAD9/wAAAAADAAAAAAD9////AAADAAAAAAD+////AAADAAAAAAD/////AAADAAAAAAAAAP//AAADAAAAAAABAP//AAADAAAAAAABAAAAAAADAAAAAAAAAAAAAAADAAAAAAD//wAAAAADAAAAAAD+/wAAAAADAAAAAAD8//7/AAAEAAAAAAD8////AAADAAMAAAD8/wAAAAADAAMAAAD8/wEAAAAEAAAAAAADAP7/AAAEAAAAAAADAP//AAAEAAAAAAADAAAAAAAEAAAAAAADAAEAAAAEAAAAAAD7//7/AAAEAAAAAAD7////AAAEAAAAAAD7/wAAAAAEAAAAAAD7/wEAAAAEAAAAAAAEAAEAAAAEAAAAAAAEAAAAAAAEAAAAAAAEAP//AAAEAAAAAAAEAP7/AAAEAAAAAAAEAP3/AAAEAAAAAAADAP3/AAAEAAAAAAACAP3/AAAEAAAAAAABAP3/AAAEAAAAAAAAAP3/AAAEAAAAAAD///3/AAAEAAAAAAD+//3/AAAEAAAAAAD9//3/AAAEAAAAAAD8//3/AAAEAAAAAAD7//3/AAAEAAAAAAD7/wIAAAAEAAAAAAD8/wIAAAAEAAAAAAD9/wIAAAAEAAAAAAD+/wIAAAAEAAAAAAD//wIAAAAEAAAAAAAAAAIAAAAEAAAAAAABAAIAAAAEAAAAAAACAAIAAAAEAAAAAAADAAIAAAAEAAAAAAAEAAIAAAAEAAAAAAADAPz/AAAEAAAAAAAEAPz/AAAEAAAAAAACAPz/AAAEAAAAAAABAPz/AAAEAAAAAAAAAPz/AAAEAAAAAAD///z/AAAEAAAAAAD+//z/AAAEAAAAAAD9//z/AAAEAAAAAAD8//z/AAAEAAAAAAD7//z/AAAEAAAAAAD7/wMAAAAEAAAAAAD8/wMAAAAEAAAAAAD9/wMAAAAEAAAAAAD+/wMAAAAEAAAAAAD//wMAAAAEAAAAAAAAAAMAAAAEAAAAAAABAAMAAAAEAAAAAAACAAMAAAAEAAAAAAADAAMAAAAEAAAAAAAEAAMAAAAEAAAAAAAFAAMAAAAEAAAAAAAFAAIAAAAEAAAAAAAFAAEAAAAEAAAAAAAFAAAAAAAEAAAAAAAFAP//AAAEAAAAAAAFAP7/AAAEAAAAAAAFAP3/AAAEAAAAAAAFAPz/AAAEAAAAAAD+//v/AAAEAAAAAAD9//v/AAAEAAAAAAD8//v/AAAEAAAAAAD6//z/AAAEAAAAAAD6//3/AAAEAAAAAAD6//7/AAAEAAAAAAD6////AAAEAAAAAAD6/wAAAAAEAAAAAAD6/wEAAAAEAAAAAAD6/wIAAAAEAAAAAAD6/wMAAAAEAAAAAAD6/wQAAAAEAAAAAAD7/wQAAAAEAAAAAAD8/wQAAAAEAAAAAAD9/wQAAAAEAAAAAAD+/wQAAAAEAAAAAAD//wQAAAAEAAAAAAAAAAQAAAAEAAAAAAABAAQAAAAEAAAAAAACAAQAAAAEAAAAAAADAAQAAAAEAAAAAAAEAAQAAAAEAAAAAAAFAAQAAAAEAAAAAAAFAPv/AAAEAAAAAAAEAPv/AAAEAAAAAAADAPv/AAAEAAAAAAACAPv/AAAEAAAAAAABAPv/AAAEAAAAAAAAAPv/AAAEAAAAAAD///v/AAAEAAAAAAD7//v/AAAEAAAAAAD6//v/AAAEAAAAAAA=")
+tile_map_data = PackedByteArray("AAD9//7/AAAEAAAAAAD+//7/AAAEAAAAAAD///7/AAAEAAAAAAAAAP7/AAAEAAAAAAABAP7/AAAEAAAAAAACAP7/AAAEAAAAAAACAP//AAAEAAAAAAACAAAAAAAEAAAAAAACAAEAAAAEAAAAAAABAAEAAAAEAAAAAAAAAAEAAAAEAAAAAAD//wEAAAAEAAAAAAD+/wEAAAAEAAAAAAD9/wEAAAAEAAAAAAD9/wAAAAAEAAAAAAD9////AAAEAAAAAAD+////AAAEAAAAAAD/////AAAEAAAAAAAAAP//AAAEAAAAAAABAP//AAAEAAAAAAABAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAD//wAAAAAEAAAAAAD+/wAAAAAEAAAAAAD8//7/AAAEAAAAAAD8////AAAEAAAAAAD8/wAAAAAEAAAAAAD8/wEAAAAEAAAAAAADAP7/AAAEAAAAAAADAP//AAAEAAAAAAADAAAAAAAEAAAAAAADAAEAAAAEAAAAAAD7//7/AAAEAAAAAAD7////AAAEAAAAAAD7/wAAAAAEAAAAAAD7/wEAAAAEAAAAAAAEAAEAAAAEAAAAAAAEAAAAAAAEAAAAAAAEAP//AAAEAAAAAAAEAP7/AAAEAAAAAAAEAP3/AAAEAAAAAAADAP3/AAAEAAAAAAACAP3/AAAEAAAAAAABAP3/AAAEAAAAAAAAAP3/AAAEAAAAAAD///3/AAAEAAAAAAD+//3/AAAEAAAAAAD9//3/AAAEAAAAAAD8//3/AAAEAAAAAAD7//3/AAAEAAAAAAD7/wIAAAAEAAAAAAD8/wIAAAAEAAAAAAD9/wIAAAAEAAAAAAD+/wIAAAAEAAAAAAD//wIAAAAEAAAAAAAAAAIAAAAEAAAAAAABAAIAAAAEAAAAAAACAAIAAAAEAAAAAAADAAIAAAAEAAAAAAAEAAIAAAAEAAAAAAADAPz/AAAEAAAAAAAEAPz/AAAEAAAAAAACAPz/AAAEAAAAAAABAPz/AAAEAAAAAAAAAPz/AAAEAAAAAAD///z/AAAEAAAAAAD+//z/AAAEAAAAAAD9//z/AAAEAAAAAAD8//z/AAAEAAAAAAD7//z/AAAEAAAAAAD7/wMAAAAEAAAAAAD8/wMAAAAEAAAAAAD9/wMAAAAEAAAAAAD+/wMAAAAEAAAAAAD//wMAAAAEAAAAAAAAAAMAAAAEAAAAAAABAAMAAAAEAAAAAAACAAMAAAAEAAAAAAADAAMAAAAEAAAAAAAEAAMAAAAEAAAAAAAFAAMAAAAEAAAAAAAFAAIAAAAEAAAAAAAFAAEAAAAEAAAAAAAFAAAAAAAEAAAAAAAFAP//AAAEAAAAAAAFAP7/AAAEAAAAAAAFAP3/AAAEAAAAAAAFAPz/AAAEAAAAAAD+//v/AAAEAAAAAAD9//v/AAAEAAAAAAD8//v/AAAEAAAAAAD6//z/AAAEAAAAAAD6//3/AAAEAAAAAAD6//7/AAAEAAAAAAD6////AAAEAAAAAAD6/wAAAAAEAAAAAAD6/wEAAAAEAAAAAAD6/wIAAAAEAAAAAAD6/wMAAAAEAAAAAAD6/wQAAAAEAAAAAAD7/wQAAAAEAAAAAAD8/wQAAAAEAAAAAAD9/wQAAAAEAAAAAAD+/wQAAAAEAAAAAAD//wQAAAAEAAAAAAAAAAQAAAAEAAAAAAABAAQAAAAEAAAAAAACAAQAAAAEAAAAAAADAAQAAAAEAAAAAAAEAAQAAAAEAAAAAAAFAAQAAAAEAAAAAAAFAPv/AAAEAAAAAAAEAPv/AAAEAAAAAAADAPv/AAAEAAAAAAACAPv/AAAEAAAAAAABAPv/AAAEAAAAAAAAAPv/AAAEAAAAAAD///v/AAAEAAAAAAD7//v/AAAEAAAAAAD6//v/AAAEAAAAAAA=")
 tile_set = SubResource("TileSet_qxb4c")
+
+[node name="Icon" type="Sprite2D" parent="Manager/Camera2D/Asthetics" unique_id=1465694279]
+position = Vector2(80, 567)
+texture = ExtResource("8_15gqu")
+
+[node name="Label" type="Label" parent="Manager/Camera2D/Asthetics/Icon" unique_id=1454217317]
+offset_left = 71.0
+offset_top = -23.0
+offset_right = 336.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_k8g1s")
+theme_override_font_sizes/font_size = 32
+text = "Made with Godot"
 
 [connection signal="confirmed" from="Manager/Camera2D/FileDialog" to="Manager/Camera2D/Audio Player/AudioStreamPlayer" method="_on_file_dialog_confirmed"]
 [connection signal="button_down" from="Manager/Camera2D/UploadFile" to="Manager/Camera2D/FileDialog" method="_on_button_button_down"]
